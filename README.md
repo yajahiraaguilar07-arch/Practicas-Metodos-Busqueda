@@ -1,8 +1,6 @@
 
 # Practicas de Metodos de Busqueda
 
-**Alumno:** Yajahira Germayoni Aguilar Hernandez
-
 **Materia:** Estructura de Datos
 
 **Unidad:** Métodos de Búsqueda
